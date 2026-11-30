@@ -19,9 +19,7 @@ def apply_discount(name, total):
         print("And Your total bill is over $500, so you get 2 free coupons")
         discount = total * 0.10
         final = total - discount
-        
-
-        
+           
     elif total > 500:
         print(f"{name},Your total bill is over $500, so you get 2 free coupons")
         final = total
