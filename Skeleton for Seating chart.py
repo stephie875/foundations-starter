@@ -1,0 +1,30 @@
+#Name 
+#DO NOT MODIFY ABOVE THIS LINE:
+#_______________________________________
+def print_seating_chart():
+    """ Add your Docstring Here """
+    #Task 1 
+    # Add your code here
+    pass
+
+def print_seating_chart_with_absent(n, m):
+    """ Add your Docstring Here """   
+    #Task 2 
+    # Add your code here
+    pass
+    
+def Class_absence(n, m):
+    """ Add your Docstring Here"""
+    #Task 3
+    #Add your code here
+    pass
+
+def main():
+     #Add your code here
+    pass
+
+
+#DO NOT MOTIFY ANYTHING BELOW THIS LINE:
+#_______________________________________   
+if __name__ == "__main__":
+    main()
