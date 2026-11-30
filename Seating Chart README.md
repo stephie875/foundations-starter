@@ -13,38 +13,49 @@ In "get_class_size ()" use python function "input" to ask the user for numerical
 3.Return both numbers to main as "rows" and "cols"
 
 
-### Task 2 : print_seating_chart(rows, cols)
+### Task 2 : print_seating_chart(n, m)
 Use returned numbers to make a nested loop that prints the full classroom.
 
 1. create a loop for row that prints all rows from 1 to rows
 2. Create another loop for columns that prints all columns
-3. Use code inside inner loop to print "S" for each seat.
+3. Use code inside inner loop to print "p" for each seat.
 4. print outcomes(tables)
 
    Your print should look like this:
-   ```
-   s s s s s
-   s s s s s
-   s s s s s
-   s s s s s
-   ```
+```
+Students Presence 1
+P P P P P 
+P P P P P 
+P P P P P 
+P P P P P 
+ ```
 
-   ### Task 3:
+   ### Task 3:def print_seating_chart_with_absence(n,m)
    print seating chart with absent students
 
    Modify the code generated above to include absences to create a new version of the chart:
    1. For this task, your instructor tells you which student is absent. ( EXAMPLE the person in row 3, column 4 is absent).
    2. Inside the inner loop, add code to print the absent student:
-      - If the student is absent print "X"
-      - Else, print"S"
+      - If the student is absent print "A"
+      - Else, print "P"
 
 
-    Your Print shuld look like this:
-   ```
-    S S S S S
-    S S S S S
-    S S S X S
-    S S S S S
+    Your Print should look like this:
+```
+Students Presence 2
+P P P P P 
+P P P P P 
+P P P A P 
+P P P P P
    ```
    ### Task 4 :more absent seats
-   Thinking of more  
+   if the students in the even row and even column they should be printed out absent, using "A" to represent absence 
+   Your print should look like this
+
+   ```
+Students Presence 3
+P P P P P 
+P A P A P 
+P P P P P 
+P A P A P
+```
