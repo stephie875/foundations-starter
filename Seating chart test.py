@@ -1,6 +1,7 @@
-# Name
-#DO NOT MODIFY ABOVE THIS LINE:
+
 #_______________________________________
+#DO NOT MODIFY ABOVE THIS LINE:
+
 def get_class_size():
     """ Ask user to input the number of rows and columns
         then makes a class setup using s as the number of students present for that day
