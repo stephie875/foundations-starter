@@ -1,21 +1,26 @@
 #Name 
 #DO NOT MODIFY ABOVE THIS LINE:
 #_______________________________________
+def get_class_size():
+""" Add your Docstring Here """
+    #Task 1 
+    # Add your code here
+    pass
 def print_seating_chart():
     """ Add your Docstring Here """
-    #Task 1 
+    #Task 2
     # Add your code here
     pass
 
 def print_seating_chart_with_absent(n, m):
     """ Add your Docstring Here """   
-    #Task 2 
+    #Task 3 
     # Add your code here
     pass
     
 def Class_absence(n, m):
     """ Add your Docstring Here"""
-    #Task 3
+    #Task 4
     #Add your code here
     pass
 
