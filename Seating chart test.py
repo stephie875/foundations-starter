@@ -3,8 +3,10 @@
 #DO NOT MODIFY ABOVE THIS LINE:
 
 def get_class_size():
-    """ Ask user to input the number of rows and columns
-        then makes a class setup using s as the number of students present for that day
+    """ Ask user how big the cclassroom is by asking for rows and columns 
+    returns:
+    n (int): number of rows in the class
+    m (int): number of columns in class
        """
 
     n = int(input("How many rows are in class: "))
@@ -12,7 +14,9 @@ def get_class_size():
     return(n, m)
     
 def print_seating_chart(n, m):
-    """ Add your Docstring Here """
+    """ print the first seating chart where everyone is present.
+    every seat gets "P" FOR PRESENT. THIS IS THE BASIC NESTED LOOP: one loop for rows, one loop inside it for columns.
+    usinf the class size asked above"""
     print()
     print("Students Presence 1")  
     for row in range(1, n+1):
@@ -22,7 +26,11 @@ def print_seating_chart(n, m):
     
                       
 def print_seating_chart_with_absence(n, m):
-    """ Add your Docstring Here """
+    """ Prints the second chart and a seat is absent 
+    "A" this represents an absent person from a seat
+    if the peson is in a row divisible by 3 and a colun divisible  by 4. the person is absent while everyone else is present 
+    this shows how an if/elsw inside a nested loop can change just one seat at a time
+    using the same class size from above"""
     print("Students Presence 2")  
     for row in range(1, n+1):
         for col in range(1, m+1):
@@ -32,8 +40,9 @@ def print_seating_chart_with_absence(n, m):
                 print("P", end=" ")
         print()
         
-def Class_absence (n, m):
-    """ Add your Docstring Here """
+def print_seating_chart_even_absence (n, m):
+    """ this prints a third chart, with a different pattern for absence 
+    a seat is absent "A" if it is in an even row and an even column. every other seat is present"""
     print("Students Presence 3")  
     for row in range(1, n+1):
         for col in range(1, m+1):
@@ -51,7 +60,7 @@ def main():
     print_seating_chart_with_absence(n, m)
     print()
     
-    Class_absence (n, m)
+    print_seating_chart_even_absence (n, m)
  
 #DO NOT MOTIFY ANYTHING BELOW THIS LINE:
 #_______________________________________   
