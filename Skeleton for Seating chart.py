@@ -6,7 +6,7 @@ def get_class_size():
     #Task 1 
     # Add your code here
     pass
-def print_seating_chart():
+def print_seating_chart(n,m):
     """ Add your Docstring Here """
     #Task 2
     # Add your code here
@@ -18,13 +18,14 @@ def print_seating_chart_with_absent(n, m):
     # Add your code here
     pass
     
-def Class_absence(n, m):
+def random_class_absence(n, m):
     """ Add your Docstring Here"""
     #Task 4
     #Add your code here
     pass
 
 def main():
+     #Task 5 
      #Add your code here
     pass
 
