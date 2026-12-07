@@ -5,8 +5,8 @@ Students are the cashiers at my aunt's shop. Their goal is to calculate the fina
 
 ### Task 1: Ask user name and items 
 List of regular Customers = [anne, kevin, Jane, amina, john] , It will be given to you. Do not modify in the main code.
-- remove the pass in this function
-- Ask the User first and last name
+- remove the 'pass' in this function
+- Ask the User for first and last name
 - Ask User for Total
 - Do not forget to return the the items you just collected
 
@@ -17,14 +17,14 @@ What is your total: 300
 ```
 
   ### Task 2: def apply_discount(name, total)
-You will have a set of customers come to you after collecting their names and total you will need to write a code that:
+You will have a set of customers come to you after collecting their names and total you will need to write a conditional to decide their final price:
 
- - Applies a 10% discount if their names are found on the regular customers list and their total is below 500.
+ - If their name is on the regular customers list and their total is below 500, they get a 10% discount.
  - if the customer's name is in the list and their total is above 500 they get both the discount and a 2 free coupons.
  - If the customer's name is not on the regular customers list but his total is above 500, they get 2 free coupons but no change in their price.
- - if the customer is not a regular and his price is below 500 he gets his normal price.
- - return your final amount
-  At the end of each code make sure to write the customer's name telling them why they got any price they have. 
+ - if the customer is not a regular and their price is below 500, they get their normal price.
+ - Return your final amount
+  At the end of each case, write the customer's name telling them why they got the price they have. 
 
 Your output should look like this :
 ```
