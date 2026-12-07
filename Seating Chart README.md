@@ -44,15 +44,14 @@ P P P P P
       - If the student is absent print "A"
       - Else, print "P"
 
-
-    Your Print should look like this:
+Your Print should look like this:
 ```
 Students Presence 2
 P P P P P 
 P P P P P 
 P P P A P 
 P P P P P
-   ```
+```
    ### Task 4: print_seating_chart_even_absence(n,m)
    on friday, the rule changes again.
    this time, if your seat us on an even row and an even column you are absent.
