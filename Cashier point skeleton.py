@@ -2,7 +2,6 @@
 regular_customers = ["anne", "kevin", "jane", "amina","john"]
 #DO NOT MODIFY ABOVE THIS LINE:
 #_______________________________________
-
 def get_info(): 
     """ Add Your DocString Here """
     #Task 1
@@ -18,7 +17,6 @@ def apply_discount(name, total):
     #TODO: Add you own code here
     pass  
     
-
 # Do not modify this function
 def main():
     while True:
@@ -31,9 +29,7 @@ def main():
             continue
         else:
              break
-            
-    
-             
+                        
     
 #DO NOT MOTIFY ANYTHING BELOW THIS LINE:
 #_______________________________________   
