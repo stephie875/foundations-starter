@@ -35,7 +35,7 @@ def print_seating_chart_with_absence(n, m):
     for row in range(1, n+1):
         for col in range(1, m+1):
             if row % 3 == 0 and col % 4 == 0:
-                print("A", end=" ")
+                print("/", end=" ")
             else:
                 print("P", end=" ")
         print()
@@ -47,7 +47,7 @@ def print_seating_chart_even_absence (n, m):
     for row in range(1, n+1):
         for col in range(1, m+1):
             if row % 2 == 0 and col % 2 == 0:
-                print("A", end=" ")
+                print("/", end=" ")
             else:
                 print("P", end=" ")
         print()
