@@ -11,9 +11,9 @@ thinking of the outer loop as walking down the rows. One row at a time, while th
 
 ### Task 1: get_class_size() 
 In "get_class_size ()" use python function "input" to ask the user for numerical information about the class:
-1.Ask the user the number of rows.
-2.Ask the user the number of columns
-3.Return both numbers to main as "rows" and "cols"
+1. Ask the user the number of rows.
+2. Ask the user the number of columns
+3. Return both numbers to main as "rows" and "cols"
 
 
 ### Task 2 : print_seating_chart(n, m)
@@ -41,7 +41,7 @@ P P P P P
    Modify the code generated above to include absences to create a new version of the chart:
    1. For this task, your instructor tells you which student is absent. ( EXAMPLE the person in row 3, column 4 is absent).
    2. Inside the inner loop, add code to print the absent student:
-      - If the student is absent print "A"
+      - If the student is absent print "/"
       - Else, print "P"
 
 Your Print should look like this:
@@ -49,7 +49,7 @@ Your Print should look like this:
 Students Presence 2
 P P P P P 
 P P P P P 
-P P P A P 
+P P P / P 
 P P P P P
 ```
    ### Task 4: print_seating_chart_even_absence(n,m)
@@ -60,7 +60,7 @@ P P P P P
    ```
 Students Presence 3
 P P P P P 
-P A P A P 
+P / P / P 
 P P P P P 
-P A P A P
+P / P / P
 ```
