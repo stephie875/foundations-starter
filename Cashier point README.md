@@ -54,4 +54,8 @@ Thank you for shopping with us!
 Move to next client (y/n): n
 ```
 
+### For instructor:
+- If a student only checks name OR total, not both they are stuck on "and"
+- if a student checks the 500 case first, then the regular customer, the output will not be thesame and they will be confused on the if/ elif order
+- if a student prints the discount but forgets to return the final amount, it means the are confused on how to use return and print
 
