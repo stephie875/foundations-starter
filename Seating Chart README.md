@@ -33,7 +33,7 @@ P P P P P
 P P P P P 
  ```
 
-   ### Task 3:def print_seating_chart_with_absence(n,m)
+   ### Task 3: print_seating_chart_with_absence(n,m)
    print seating chart with an absent student.
    imagine the next day, one person fell sick and didn't come to class.
    That person is in Row 3, Column 4.
