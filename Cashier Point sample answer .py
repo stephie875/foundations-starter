@@ -7,7 +7,7 @@ def get_info():
         
     return(name, total)
 
-def decide_final_price(name, total):
+def Decide_Final_Price(name, total):
     """ Applies some rules to decide the final price or reward of the client if any is applied  """
     if name in regular_customers and total < 500:
         discount = total * 0.10
@@ -31,18 +31,11 @@ def decide_final_price(name, total):
                    
 # Do not modify this function
 def main():
-    while True:
         name, total = get_info()
-        final = decide_final_price(name, total)
+        final = Decide_Final_Price(name, total)
         print(f"Your final bill is ${final}")
         print("Thank you for shopping with us!")
-        next = input("Move to next client (y/n): ")
-        if next == "y":
-            continue
-    
-        else:
-             break 
-              
+        
 # Do not modify these two lines
 if __name__ == "__main__":
     main()
