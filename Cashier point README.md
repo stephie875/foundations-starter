@@ -16,7 +16,7 @@ What is your name: jane
 What is your total: 300
 ```
 
-### Task 2: def decide_Final_Price(name, total)
+### Task 2: Decide_Final_Price(name, total)
 You will have a set of customers come to you after collecting their names and total you will need to write a conditional to decide their final price:
 #### Task 2A: Only think about WHOis buying 
 When you come to the shop there is only rule for that day:
@@ -45,7 +45,6 @@ Now forget about regulars. The shop has only ONE rule for today:
 At the end of each case, write the customer's name telling them why they got the price they have. 
 return your final amount 
 
-Your output should look like this :
  Expected output Task 2A:
 ```
 What is your name: jane
