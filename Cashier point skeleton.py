@@ -12,7 +12,7 @@ def Decide_final_price(name, total):
     """ Add Your DocString Here """
     #Task 2A:Deal only with the regular customer 
     #Task 2B: Deal only with the total,
-    #Task 2C:when both rules apply together , remember only one outcome per customer
+    #Task 2C: when both rules apply together, remember only one outcome per customer
     pass  
     
 # Do not modify this function
