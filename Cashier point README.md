@@ -16,7 +16,7 @@ What is your name: jane
 What is your total: 300
 ```
 
-### Task 2: def Decide_Final_Price(name, total)
+### Task 2: def decide_Final_Price(name, total)
 You will have a set of customers come to you after collecting their names and total you will need to write a conditional to decide their final price:
 #### Task 2A: Only think about WHOis buying 
 When you come to the shop there is only rule for that day:
@@ -46,31 +46,53 @@ At the end of each case, write the customer's name telling them why they got the
 return your final amount 
 
 Your output should look like this :
+ Expected output Task 2A:
 ```
-What is your name: anne
-What is your total: 400
-anne, your a regular! You get 10% off
-Your final bill is $360.0
+What is your name: jane
+What is your total: 100
+jane, your a regular! You get 10% off
+Your final bill is $90.0
 Thank you for shopping with us!
-Move to next client (y/n): y
-What is your name: kevin
-What is your total: 600
-kevin, your a regular! You get 10% off
-And Your total bill is over $500, so you get 2 free coupons
-Your final bill is $540.0
+
+What is your name: bob
+What is your total: 100
+Your final bill is $100.0
 Thank you for shopping with us!
-Move to next client (y/n): y
-What is your name: me
+```
+
+Expected output Task 2B: 
+```
+What is your name: bob
 What is your total: 600
-me,Your total bill is over $500, so you get 2 free coupons
+bob,Your total bill is over $500, so you get 2 free coupons
 Your final bill is $600
 Thank you for shopping with us!
-Move to next client (y/n): y
-What is your name: you
-What is your total: 50
-Your final bill is $50
+
+What is your name: bob
+What is your total: 100
+Your final bill is $100.0
 Thank you for shopping with us!
-Move to next client (y/n): n
+```
+
+Expected Output Task 2C:
+```
+What is your name: anne
+What is your total: 600
+anne, you're a regular! You get 10% off and your total is over $500, so you get 4 free coupons too!!
+Your final bill is $540.0
+Thank you for shopping with us!
+
+What is your name: anne
+What is your total: 400
+anne, you're a regular! You get 10% off
+Your final bill is $360.0
+Thank you for shopping with us!
+
+What is your name: bob
+What is your total: 600
+bob,Your total bill is over $500, so you get 2 free coupons
+Your final bill is $600
+Thank you for shopping with us!
 ```
 
 ### For instructor:
